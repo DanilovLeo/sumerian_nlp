@@ -1,0 +1,8 @@
+# Python 3.11, single NVIDIA A100 80GB GPU. Install torch separately for your CUDA build.
+transformers==4.44.2
+datasets==2.21.0
+accelerate==0.34.2
+sacrebleu==2.4.3
+sentencepiece==0.2.0
+numpy==1.26.4
+pandas>=2.2,<2.3

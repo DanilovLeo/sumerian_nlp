@@ -1,0 +1,18 @@
+# Model checkpoints — too large for git (2–7 GB .bin files)
+models/
+*.bin
+*.safetensors
+checkpoint-*/
+
+# HuggingFace cache
+hf_home/
+.cache/
+
+# Cloned data repos (fetched at runtime by the notebook)
+Machine-Translation/
+Semi-Supervised-NMT-for-Sumerian-English/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
